@@ -161,9 +161,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
    url: link direto do .exe (ex.: GitHub Releases) */
 const VERSIONS = [
  { v:"1.2", date:"03/12/2026", url:"https://github.com/PedrosoTech/pedrosotech-lab/releases/download/v1.2/PedrosoTechLab.exe", size:"",
-   notes:["Dashboard com temperatura e potência da CPU e GPU","Aba Hardware com layout em painéis","Relatório completo em .txt"] },
- { v:"1.1", date:"", url:"#", size:"",
-   notes:["Abas Dashboard, Processos e Rede"] }
+   notes:["Dashboard com temperatura e potência da CPU e GPU","Aba Hardware com layout em painéis","Relatório completo em .txt"] }
 ];
 
 const box = document.getElementById('versions');
@@ -182,10 +180,10 @@ VERSIONS.forEach((x,i)=>{
  d.append(left, ul, a);
  box.appendChild(d);
 });
-const top = VERSIONS[0];
+const latest = VERSIONS[0];
 const b = document.getElementById('btn-latest');
-b.href = top.url; b.textContent = 'Baixar v' + top.v; b.setAttribute('download','');
-document.getElementById('latest-meta').textContent = 'Versão ' + top.v + ' · Windows 10 e 11 · 64 bits';
+b.href = latest.url; b.textContent = "Baixar v" + latest.v; b.setAttribute('download','');
+document.getElementById('latest-meta').textContent = "Versão " + latest.v + ' · Windows 10 e 11 · 64 bits';
 document.getElementById('yr').textContent = new Date().getFullYear();
 </script>
 </body>
